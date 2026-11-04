@@ -2,7 +2,7 @@
 
 👀 I’m interested in webpage development.
 
-🌱 I’m currently learning JS/Py/HTML/CSS/PHP and exploring more programming languages.
+🌱 I’m currently learning JS/Py/HTML/CSS/PHP/Java and exploring more programming languages.
 
 💞️ I’m looking to make my first graphical game/interface.
 
